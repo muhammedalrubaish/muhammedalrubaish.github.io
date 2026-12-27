@@ -7,43 +7,55 @@
 <meta name="description" content="AI شروحات عملية بالعربي · Agents · Tools · Open-source">
 <meta property="og:title" content="Muhammed Alrubaish | محمد الربيش">
 <meta property="og:description" content="AI شروحات عملية بالعربي · Agents · Tools · Open-source">
+<meta property="og:image" content="https://muhammedalrubaish.github.io/avatar.jpg">
+<link rel="icon" href="logo.png">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0b0f17;--card:#141b29;--line:#243049;--fg:#eef2f8;--mut:#93a0b8;--acc:#5ee1b0}
-*{box-sizing:border-box}
-body{margin:0;min-height:100vh;background:radial-gradient(900px 500px at 50% -10%,#16223a,var(--bg));color:var(--fg);font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;display:flex;justify-content:center;padding:32px 16px}
-main{width:100%;max-width:460px;text-align:center}
-.av{width:92px;height:92px;border-radius:50%;margin:8px auto 14px;background:linear-gradient(135deg,var(--acc),#4aa3ff);display:grid;place-items:center;font-size:38px;font-weight:700;color:#06231a}
-h1{margin:0;font-size:24px}
-.en{color:var(--mut);margin:4px 0 0;direction:ltr}
-.bio{margin:14px 0 26px;line-height:1.9;color:var(--mut)}
-.sec{margin:22px 0 8px;text-align:start;font-size:13px;color:var(--acc);letter-spacing:.5px}
-a.btn{display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--card);border:1px solid var(--line);color:var(--fg);text-decoration:none;padding:14px 16px;border-radius:14px;margin:10px 0;transition:.15s}
-a.btn:hover{border-color:var(--acc);transform:translateY(-1px)}
-a.btn small{display:block;color:var(--mut);font-size:12px;margin-top:2px;text-align:start}
-a.btn span.t{text-align:start}
-.arrow{color:var(--acc);font-size:18px}
-footer{margin-top:30px;color:var(--mut);font-size:12px;direction:ltr}
+:root{--bg:#070708;--card:#111114;--line:#1f1f25;--fg:#fff;--mut:#8a8a8a;--p:#5ec6d0;--a:#e8b84b}
+*{box-sizing:border-box;margin:0;padding:0;font-family:'Cairo',system-ui,sans-serif}
+body{background:var(--bg);color:var(--fg);min-height:100vh;display:flex;justify-content:center;padding:36px 16px;position:relative;overflow-x:hidden;line-height:1.6}
+body::before,body::after{content:'';position:fixed;border-radius:50%;pointer-events:none;filter:blur(100px);z-index:0}
+body::before{width:480px;height:480px;background:radial-gradient(circle,rgba(94,198,208,.14),transparent 70%);top:-120px;right:-120px}
+body::after{width:400px;height:400px;background:radial-gradient(circle,rgba(232,184,75,.09),transparent 70%);bottom:5%;left:-120px}
+main{position:relative;z-index:1;width:100%;max-width:460px;text-align:center}
+.av{width:104px;height:104px;border-radius:50%;margin:6px auto 14px;padding:3px;background:linear-gradient(135deg,var(--p),var(--a))}
+.av img{width:100%;height:100%;border-radius:50%;object-fit:cover;transform:scale(1.0);background:#000;display:block;border:3px solid var(--bg)}
+h1{font-size:26px;font-weight:800}
+.en{color:var(--mut);direction:ltr}
+.bio{margin:12px 0 8px;color:#cfd3d8}
+.bio span{color:var(--p)}
+.sec{margin:26px 0 8px;text-align:start;font-size:13px;font-weight:700;background:linear-gradient(135deg,var(--p),var(--a));-webkit-background-clip:text;background-clip:text;color:transparent;width:fit-content}
+a.btn{display:flex;align-items:center;gap:14px;background:var(--card);border:1px solid var(--line);color:var(--fg);text-decoration:none;padding:13px 14px;border-radius:16px;margin:10px 0;transition:.2s}
+a.btn:hover{border-color:var(--p);transform:translateY(-2px);box-shadow:0 8px 24px rgba(94,198,208,.12)}
+.ic{width:42px;height:42px;border-radius:12px;background:rgba(94,198,208,.1);color:var(--p);display:grid;place-items:center;flex:none}
+.ic svg{width:22px;height:22px}
+.t{flex:1;text-align:start}
+.t b{display:block;font-weight:700}
+.t small{display:block;color:var(--mut);font-size:12px;line-height:1.5}
+.arrow{color:var(--a);font-size:18px}
+footer{margin-top:32px;color:var(--mut);font-size:12px;direction:ltr}
 </style>
 </head>
 <body>
 <main>
-  <div class="av">M</div>
+  <div class="av"><img src="avatar.jpg" alt="Muhammed Alrubaish"></div>
   <h1>محمد الربيش</h1>
   <p class="en">Muhammed Alrubaish</p>
   <p class="bio">AI شروحات عملية بالعربي 🤖<br><span dir="ltr">Agents · Tools · Open-source</span></p>
 
+  <div class="sec">موقعي · Website</div>
+  <a class="btn" href="https://malrubaish.com" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.6 2.8 4 6 4 9.5s-1.4 6.7-4 9.5c-2.6-2.8-4-6-4-9.5s1.4-6.7 4-9.5z"/></svg></span><span class="t"><b>malrubaish.com</b><small>مصمم واجهات وتجربة مستخدم · UI/UX Designer</small></span><span class="arrow">&#8592;</span></a>
+
   <div class="sec">المشاريع · Projects</div>
-  <a class="btn" href="https://github.com/muhammedalrubaish/preflight" target="_blank" rel="noopener">
-    <span class="t"><b>preflight</b><small>مهارة تعطي وكيلك الوقت المتوقع والنموذج قبل كل مهمة · ETA + model brief before every agent task</small></span><span class="arrow">←</span>
-  </a>
+  <a class="btn" href="https://github.com/muhammedalrubaish/preflight" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.4 5.2L20 9l-4 4 1 5.6-5-2.8-5 2.8 1-5.6-4-4 5.6-.8z"/></svg></span><span class="t"><b>preflight</b><small>مهارة تعطي وكيلك الوقت المتوقع والنموذج قبل كل مهمة · ETA + model brief before every agent task</small></span><span class="arrow">&#8592;</span></a>
 
   <div class="sec">حساباتي · Links</div>
-  <a class="btn" href="https://www.tiktok.com/@m_alrubaish" target="_blank" rel="noopener"><span class="t"><b>TikTok</b><small>@m_alrubaish</small></span><span class="arrow">←</span></a>
-  <a class="btn" href="https://x.com/m_alrubaish" target="_blank" rel="noopener"><span class="t"><b>X</b><small>@m_alrubaish</small></span><span class="arrow">←</span></a>
-  <a class="btn" href="https://www.linkedin.com/in/muhammedalrubaish" target="_blank" rel="noopener"><span class="t"><b>LinkedIn</b><small>muhammedalrubaish</small></span><span class="arrow">←</span></a>
-  <a class="btn" href="https://github.com/muhammedalrubaish" target="_blank" rel="noopener"><span class="t"><b>GitHub</b><small>muhammedalrubaish</small></span><span class="arrow">←</span></a>
+  <a class="btn" href="https://www.tiktok.com/@m_alrubaish" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M16.6 5.8A4.3 4.3 0 0 1 15.5 3h-3.1v12.4a2.6 2.6 0 1 1-2.6-2.6c.27 0 .53.04.77.12V9.7a5.7 5.7 0 1 0 4.93 5.7V9.1a7.4 7.4 0 0 0 4.3 1.4V7.4a4.3 4.3 0 0 1-3.2-1.6z"/></svg></span><span class="t"><b>TikTok</b><small>@m_alrubaish</small></span><span class="arrow">&#8592;</span></a>
+  <a class="btn" href="https://x.com/m_alrubaish" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.66l-5.21-6.82-5.97 6.82H1.67l7.73-8.84L1.25 2.25h6.83l4.71 6.23zm-1.16 17.52h1.83L7.08 4.13H5.12z"/></svg></span><span class="t"><b>X</b><small>@m_alrubaish</small></span><span class="arrow">&#8592;</span></a>
+  <a class="btn" href="https://www.linkedin.com/in/muhammedalrubaish" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></span><span class="t"><b>LinkedIn</b><small>muhammedalrubaish</small></span><span class="arrow">&#8592;</span></a>
+  <a class="btn" href="https://github.com/muhammedalrubaish" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.26.8-.58v-2c-3.34.73-4.04-1.6-4.04-1.6-.55-1.4-1.33-1.76-1.33-1.76-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49 1 .1-.78.42-1.3.76-1.6-2.67-.3-5.47-1.33-5.47-5.93 0-1.3.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18.77.84 1.23 1.91 1.23 3.22 0 4.61-2.8 5.63-5.48 5.92.42.36.81 1.1.81 2.22v3.29c0 .32.19.7.8.58A12 12 0 0 0 12 .3"/></svg></span><span class="t"><b>GitHub</b><small>muhammedalrubaish</small></span><span class="arrow">&#8592;</span></a>
 
-  <footer>© Muhammed Alrubaish</footer>
+  <footer>&copy; Muhammed Alrubaish</footer>
 </main>
 </body>
 </html>
